@@ -1,0 +1,12 @@
+.rpp-wrap {
+  overflow: hidden;
+}
+
+.rpp-fit {
+  margin: 0 auto;
+}
+
+.rpp-zoom {
+  width: 794px;
+  transform-origin: top left;
+}

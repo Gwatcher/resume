@@ -1,0 +1,191 @@
+.re-editor {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.re-sec {
+  padding: 16px;
+  background: #ffffff;
+  border: 1px solid #ececf1;
+  border-radius: 8px;
+}
+
+.re-sec-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.re-sec-title {
+  margin: 0 0 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #26262b;
+}
+
+.re-sec-title.solo {
+  margin-bottom: 12px;
+}
+
+.re-sec-head .re-sec-title {
+  margin: 0;
+}
+
+.re-avatar-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.re-avatar-main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.re-avatar-main .ant-input {
+  flex: 1;
+  min-width: 0;
+}
+
+.re-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.re-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 10px;
+  min-width: 0;
+}
+
+.re-label {
+  font-size: 12px;
+  color: #8a8a94;
+}
+
+.re-entry {
+  margin-bottom: 12px;
+  padding: 12px;
+  background: #fafafc;
+  border: 1px dashed #dcdce4;
+  border-radius: 6px;
+}
+
+.re-entry-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.re-entry-name {
+  max-width: 70%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 13px;
+  font-weight: 600;
+  color: #26262b;
+}
+
+.re-empty {
+  margin: 0;
+  font-size: 12.5px;
+  color: #a0a0aa;
+}
+
+@media (max-width: 560px) {
+  .re-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+.re-drag-handle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 26px;
+  color: #b8b8c2;
+  cursor: grab;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.re-drag-handle:hover {
+  color: #4096ff;
+  background: #f0f6ff;
+}
+
+.re-drag-handle:active {
+  cursor: grabbing;
+}
+
+.re-sec.drop-top,
+.re-entry.drop-top {
+  box-shadow: inset 0 3px 0 0 #4096ff;
+}
+
+.re-sec.drop-bottom,
+.re-entry.drop-bottom {
+  box-shadow: inset 0 -3px 0 0 #4096ff;
+}
+
+.re-sec-head .re-sec-title {
+  flex: 1;
+  min-width: 0;
+}
+
+.re-sec-tools {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.re-sec.is-dragging,
+.re-entry.is-dragging {
+  opacity: 0.55;
+  border-style: dashed;
+}
+
+.re-sec-off-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.re-sec-off-label {
+  font-size: 12.5px;
+  color: #a0a0aa;
+}
+
+.re-entry-tools {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.re-avatar-main {
+  flex-wrap: wrap;
+}
+
+.re-custom-title {
+  flex: 1;
+  min-width: 0;
+  padding: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #26262b;
+}

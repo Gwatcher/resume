@@ -1,0 +1,33 @@
+{
+  "name": "preview-project",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:local": "vite --config vite.config.local.js",
+    "build": "npm run typecheck && vite build",
+    "typecheck": "npx --no-install tsc --noEmit",
+    "build:dev": "VITE_BASE=/static/acode_projects_static/$PROJECT_NAME/ npm run build",
+    "build:prod": "VITE_BASE=/static/yipei_ai_projects_static/$PROJECT_NAME/ npm run build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@ant-design/icons": "^5.2.6",
+    "@vitejs/plugin-react": "^4.2.1",
+    "antd": "^5.12.0",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^2.5.2",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-refresh": "^0.11.0",
+    "react-router-dom": "^6.20.0",
+    "typescript": "^5.2.2",
+    "vite": "^4.5.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.43",
+    "@types/react-dom": "^18.2.17",
+    "less": "^4.2.0"
+  }
+}

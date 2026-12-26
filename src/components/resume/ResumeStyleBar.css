@@ -1,0 +1,138 @@
+.rsb-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.rsb-label {
+  font-size: 12.5px;
+  color: #8a8a94;
+}
+
+.rsb-swatches {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.rsb-swatch {
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px #dcdce4;
+  cursor: pointer;
+}
+
+.rsb-swatch.is-active {
+  box-shadow: 0 0 0 2px #4096ff;
+}
+
+.rsb-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 320px;
+}
+
+.rsb-group {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.rsb-group .rsb-label {
+  color: #5c5c66;
+  font-size: 13px;
+}
+
+.rst-panel {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.rst-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 6px 8px;
+  background: #ffffff;
+  border: 1px solid #ececf1;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.rst-card:hover {
+  border-color: #4096ff;
+}
+
+.rst-card.is-active {
+  border-color: #4096ff;
+  box-shadow: 0 0 0 1px #4096ff;
+}
+
+.rst-thumb {
+  position: relative;
+  width: 56px;
+  height: 74px;
+  padding: 8px 7px;
+  background: #ffffff;
+  border: 1px solid #e4e4ec;
+  border-radius: 3px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  overflow: hidden;
+}
+
+.rst-thumb-band {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 12px;
+  opacity: 0.16;
+}
+
+.rst-thumb:not(.rst-thumb-side) .rst-thumb-band {
+  inset: 0 0 auto 0;
+  width: auto;
+  height: 12px;
+  opacity: 0.9;
+}
+
+.rst-thumb-name {
+  height: 5px;
+  width: 60%;
+  background: #c9ccd6;
+  border-radius: 1px;
+}
+
+.rst-thumb-line {
+  height: 3px;
+  background: #e4e4ec;
+  border-radius: 1px;
+}
+
+.rst-thumb-line.short {
+  width: 70%;
+}
+
+.rst-thumb-side .rst-thumb-name,
+.rst-thumb-side .rst-thumb-line {
+  margin-left: 10px;
+}
+
+.rst-name {
+  font-size: 12px;
+  font-weight: 600;
+  color: #26262b;
+}
+
+.rst-desc {
+  font-size: 11px;
+  color: #a0a0aa;
+}

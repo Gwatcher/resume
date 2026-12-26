@@ -1,0 +1,71 @@
+.rp-page {
+  min-height: 100vh;
+  padding: 20px 24px 44px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background: linear-gradient(180deg, #f6f6f8, #efeff2);
+}
+
+.rp-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.rp-toolbar-info {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.rp-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f1f24;
+}
+
+.rp-sub {
+  font-size: 12.5px;
+  color: #8a8a94;
+}
+
+.rp-toolbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.rp-accents {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-right: 4px;
+}
+
+.rp-accent {
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 2px #ffffff;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.rp-accent:hover {
+  transform: scale(1.12);
+}
+
+.rp-accent.is-active {
+  border-color: #1f1f24;
+}
+
+.rp-body {
+  flex: 1;
+}

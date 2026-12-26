@@ -1,0 +1,468 @@
+.cover-page {
+  background: var(--c-canvas);
+  color: var(--c-ink);
+  font-family: var(--font-sans);
+}
+
+/* ---- 顶部导航 ---- */
+.cv-nav {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  height: 60px;
+  padding: 0 32px;
+  background: rgba(255, 255, 255, 0.86);
+  border-bottom: 1px solid var(--c-hairline);
+  backdrop-filter: blur(8px);
+}
+
+.cv-logo {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.cv-logo-mark {
+  position: relative;
+  width: 20px;
+  height: 20px;
+  border-radius: 5px;
+  background: linear-gradient(135deg, #171717, #52525b);
+}
+
+.cv-logo-mark::after {
+  content: '';
+  position: absolute;
+  left: 5px;
+  right: 5px;
+  top: 7px;
+  height: 2px;
+  border-radius: 1px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 4px 0 rgba(255, 255, 255, 0.55);
+}
+
+.cv-nav-links {
+  display: flex;
+  gap: 28px;
+}
+
+.cv-nav-links button {
+  padding: 0;
+  font-family: inherit;
+  font-size: 13.5px;
+  color: var(--c-body);
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.cv-nav-links button:hover {
+  color: var(--c-ink);
+}
+
+/* ---- 按钮风格（黑色主按钮，贴全站 Vercel 极简风） ---- */
+.cover-page .ant-btn.cv-btn {
+  height: 40px;
+  padding: 0 20px;
+  font-weight: 600;
+  border-radius: 10px;
+  background: var(--c-primary);
+  border: none;
+  box-shadow: none;
+}
+
+.cover-page .ant-btn.cv-btn:hover {
+  background: #3d3d3d !important;
+}
+
+.cover-page .ant-btn.cv-btn-ghost {
+  height: 40px;
+  padding: 0 20px;
+  font-weight: 600;
+  color: var(--c-ink);
+  background: #ffffff;
+  border: 1px solid var(--c-hairline);
+  border-radius: 10px;
+  box-shadow: none;
+}
+
+.cover-page .ant-btn.cv-btn-ghost:hover {
+  color: var(--c-ink) !important;
+  border-color: #b9b9c0;
+}
+
+.cover-page .ant-btn.cv-btn-light {
+  height: 44px;
+  padding: 0 24px;
+  font-weight: 600;
+  color: #171717 !important;
+  background: #ffffff;
+  border: none;
+  border-radius: 10px;
+  box-shadow: none;
+}
+
+.cover-page .ant-btn.cv-btn-light:hover {
+  background: #e8e8ec !important;
+}
+
+/* ---- Hero ---- */
+.cv-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 460px);
+  gap: 48px;
+  align-items: center;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 84px 32px 72px;
+}
+
+.cv-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(#e3e3e9 1px, transparent 1px);
+  background-size: 26px 26px;
+  mask-image: radial-gradient(ellipse 70% 60% at 60% 40%, #000 30%, transparent 75%);
+  -webkit-mask-image: radial-gradient(ellipse 70% 60% at 60% 40%, #000 30%, transparent 75%);
+  pointer-events: none;
+}
+
+.cv-hero-copy {
+  position: relative;
+  z-index: 1;
+}
+
+.cv-badge {
+  display: inline-block;
+  padding: 5px 14px;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--c-body);
+  background: var(--c-canvas);
+  border: 1px solid var(--c-hairline);
+  border-radius: var(--r-pill);
+}
+
+.cv-hero h1 {
+  margin: 20px 0 0;
+  font-size: clamp(34px, 4.6vw, 54px);
+  font-weight: 700;
+  line-height: 1.14;
+  letter-spacing: -0.035em;
+}
+
+.cv-hero h1 em {
+  font-style: normal;
+  background: linear-gradient(92deg, #0060ff 10%, #7c3aed 90%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.cv-hero-sub {
+  max-width: 520px;
+  margin: 18px 0 0;
+  font-size: 16px;
+  line-height: 1.75;
+  color: var(--c-body);
+}
+
+.cv-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 32px;
+}
+
+.cv-hero-points {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin: 28px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cv-hero-points li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--c-mute);
+}
+
+.cv-hero-points .anticon {
+  color: var(--c-success);
+}
+
+.cv-hero-visual {
+  position: relative;
+  z-index: 1;
+}
+
+/* ---- 通用区块 ---- */
+.cv-section {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 72px 32px;
+  border-top: 1px solid var(--c-hairline);
+}
+
+.cv-kicker {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--c-link);
+}
+
+.cv-section h2 {
+  margin: 10px 0 0;
+  font-size: clamp(24px, 3vw, 34px);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+.cv-section-sub {
+  max-width: 580px;
+  margin: 12px 0 40px;
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--c-body);
+}
+
+/* ---- 功能矩阵 ---- */
+.cv-features {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+.cv-feat {
+  padding: 22px 20px;
+  background: #ffffff;
+  border: 1px solid var(--c-hairline);
+  border-radius: var(--r-lg);
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cv-feat:hover {
+  border-color: #c9c9cf;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.cv-feat-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  margin-bottom: 14px;
+  font-size: 16px;
+  color: var(--c-ink);
+  background: var(--c-canvas-soft-2);
+  border-radius: 8px;
+}
+
+.cv-feat h3 {
+  margin: 0 0 8px;
+  font-size: 15px;
+  letter-spacing: -0.01em;
+}
+
+.cv-feat p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--c-body);
+}
+
+/* ---- 三步上手 ---- */
+.cv-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.cv-step {
+  padding: 24px 22px;
+  background: linear-gradient(180deg, #ffffff, var(--c-canvas-soft));
+  border: 1px solid var(--c-hairline);
+  border-radius: var(--r-lg);
+}
+
+.cv-step-no {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--c-link);
+}
+
+.cv-step h3 {
+  margin: 10px 0 8px;
+  font-size: 16px;
+  letter-spacing: -0.01em;
+}
+
+.cv-step p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.75;
+  color: var(--c-body);
+}
+
+/* ---- 模板色卡 ---- */
+.cv-templates {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.cv-mini {
+  width: 104px;
+  height: 138px;
+  padding: 12px 12px 0;
+  background: var(--c-canvas);
+  border: 1px solid var(--c-hairline);
+  border-bottom: none;
+  border-radius: 8px 8px 0 0;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cv-mini:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+.cv-mini-line {
+  display: block;
+  height: 6px;
+  margin-top: 9px;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 3px;
+}
+
+.cv-mini-line.short {
+  width: 60%;
+}
+
+.cv-mini-name {
+  height: 9px;
+  width: 55%;
+  margin-top: 0;
+  background: rgba(255, 255, 255, 0.95);
+}
+
+.cv-template-names {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.cv-template-names span {
+  padding: 4px 12px;
+  font-size: 12.5px;
+  color: var(--c-body);
+  background: var(--c-canvas-soft-2);
+  border-radius: var(--r-pill);
+}
+
+/* ---- 底部 CTA ---- */
+.cv-final {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 32px 72px;
+}
+
+.cv-final-card {
+  padding: 60px 48px;
+  text-align: center;
+  color: #ffffff;
+  background: #171717;
+  background-image: radial-gradient(ellipse 60% 90% at 50% -20%, rgba(0, 96, 255, 0.35), transparent 65%),
+    radial-gradient(ellipse 50% 80% at 85% 110%, rgba(124, 58, 237, 0.28), transparent 60%);
+  border-radius: 20px;
+}
+
+.cv-final-card h2 {
+  margin: 0;
+  font-size: clamp(24px, 3vw, 34px);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+.cv-final-card p {
+  max-width: 520px;
+  margin: 14px auto 30px;
+  font-size: 15px;
+  line-height: 1.75;
+  color: #a1a1aa;
+}
+
+/* ---- 页脚 ---- */
+.cv-foot {
+  padding: 24px 32px;
+  font-size: 12.5px;
+  color: var(--c-mute);
+  text-align: center;
+  border-top: 1px solid var(--c-hairline);
+}
+
+/* ---- 响应式 ---- */
+@media (max-width: 960px) {
+  .cv-nav-links {
+    display: none;
+  }
+
+  .cv-hero {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding-top: 56px;
+  }
+
+  .cv-features {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cv-steps {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .cv-nav {
+    padding: 0 20px;
+  }
+
+  .cv-section {
+    padding: 56px 20px;
+  }
+
+  .cv-hero {
+    padding: 48px 20px 56px;
+  }
+
+  .cv-features {
+    grid-template-columns: 1fr;
+  }
+
+  .cv-final {
+    padding: 0 20px 56px;
+  }
+
+  .cv-final-card {
+    padding: 44px 24px;
+  }
+}
