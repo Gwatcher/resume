@@ -108,11 +108,7 @@ export const RESUME_PRINT_CSS = `
 }
 
 .rd-sec-title::before {
-  content: '';
-  width: calc(4px * var(--fit-s));
-  height: 1em;
-  border-radius: 1px;
-  background: var(--rd-accent);
+  display: none;
 }
 
 .rd-entry + .rd-entry {
@@ -186,7 +182,6 @@ export const RESUME_PRINT_CSS = `
   line-height: 1.5;
   color: var(--rd-accent);
   background: #f5f6fb;
-  background: color-mix(in srgb, var(--rd-accent) 8%, #ffffff);
   border: 1px solid #e4e4ec;
   border-radius: 3px;
   white-space: nowrap;
@@ -241,7 +236,6 @@ export const RESUME_PRINT_CSS = `
   flex-shrink: 0;
   padding: calc(30px * var(--fit-s)) calc(22px * var(--fit-s)) calc(40px * var(--fit-s));
   background: #f7f8fb;
-  background: color-mix(in srgb, var(--rd-accent) 5%, #ffffff);
 }
 
 .rd-main {
